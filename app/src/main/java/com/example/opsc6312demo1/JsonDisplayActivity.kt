@@ -18,8 +18,5 @@ class JsonDisplayActivity : AppCompatActivity() {
         btnViewJson.setOnClickListener {
             txtViewJson.text = jsonData ?: "No JSON data received."
         }
-
-
-
     }
 }
